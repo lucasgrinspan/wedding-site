@@ -40,8 +40,8 @@ const EMAIL_COPY = {
     rsvpUrl: "https://lucasandlianne.com/rsvp.html",
     rsvpLinkText: "RSVP page",
     changesPrefix: "Need to update anyone in your party's response or make a change? Simply revisit our",
-    changesSuffix: "by December 31, 2026 to submit an updated response.",
-    changesPlain: "Need to update anyone in your party's response or make a change? Simply revisit our RSVP page at https://lucasandlianne.com/rsvp.html by December 31, 2026 to submit an updated response.",
+    changesSuffix: "by January 20, 2027 to submit an updated response.",
+    changesPlain: "Need to update anyone in your party's response or make a change? Simply revisit our RSVP page at https://lucasandlianne.com/rsvp.html by January 20, 2027 to submit an updated response.",
   },
   es: {
     subject: "Confirmación de Asistencia — Casamiento de Lianne & Lucas",
@@ -72,8 +72,8 @@ const EMAIL_COPY = {
     rsvpUrl: "https://lucasandlianne.com/es/rsvp.html",
     rsvpLinkText: "página de confirmación",
     changesPrefix: "¿Necesitás actualizar la respuesta de alguien de tu grupo o hacer algún cambio? Podés volver a visitar nuestra",
-    changesSuffix: "hasta el 31 de diciembre de 2026 para enviar una respuesta actualizada.",
-    changesPlain: "¿Necesitás actualizar la respuesta de alguien de tu grupo o hacer algún cambio? Podés volver a visitar nuestra página de confirmación en https://lucasandlianne.com/es/rsvp.html hasta el 31 de diciembre de 2026 para enviar una respuesta actualizada.",
+    changesSuffix: "hasta el 20 de enero de 2027 para enviar una respuesta actualizada.",
+    changesPlain: "¿Necesitás actualizar la respuesta de alguien de tu grupo o hacer algún cambio? Podés volver a visitar nuestra página de confirmación en https://lucasandlianne.com/es/rsvp.html hasta el 20 de enero de 2027 para enviar una respuesta actualizada.",
   },
 } as const;
 

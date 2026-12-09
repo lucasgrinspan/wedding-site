@@ -69,7 +69,7 @@ function injectEnglishEnhancements(html, fileName) {
     )
   } else if (out.includes('</footer>')) {
     out = out.replace('</footer>', `  ${switcher}\n  </footer>`)
-  } else if (out.includes('</section>\n  </main>')) {
+  } else if (/<\/section>\s*<\/main>/.test(out)) {
     out = out.replace(/<\/section>\s*<\/main>/, `\n      ${switcher}\n    </section>\n  </main>`)
   } else {
     out = out.replace('</body>', `${switcher}\n</body>`)
@@ -108,7 +108,7 @@ function renderSpanishHtml(englishHtml, fileName) {
 
   // 3. Replace inner content for elements with data-i18n="key"
   html = html.replace(
-    /<([a-zA-Z0-9]+)\b([^>]*?\bdata-i18n="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/g,
+    /<([a-zA-Z0-9]+)\b([^>]*?\bdata-i18n="([^"]+)"[^>]*)>([\s\S]*?)<\/\1\s*>/g,
     (_full, tag, attrs, key) => {
       const translated = esStrings[key]
       if (translated === undefined) {

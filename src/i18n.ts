@@ -41,7 +41,7 @@ export const esStrings: Record<string, string> = {
   'hero.dateLocation': '20 DE FEBRERO DE 2027 \u2022 MIAMI, FL',
   'hero.countdownPlaceholder': '¡FALTAN --- DÍAS!',
   'hero.rsvpBtn': 'Confirmar Asistencia',
-  'hero.rsvpDeadline': 'Confirmar antes del 31 de diciembre',
+  'hero.rsvpDeadline': 'Confirmar antes del 20 de enero',
   'hero.detailsBtn': 'Detalles',
 
   // Celebration & Details Section (Home & Details Page)
@@ -60,13 +60,14 @@ export const esStrings: Record<string, string> = {
   'details.travel.sub': 'Recomendamos hospedarse por la zona de Coral Gables, Coconut Grove o Pinecrest.',
   'details.rsvp.title': 'RSVP',
   'details.rsvp.main': 'Confirmar Asistencia',
-  'details.rsvp.sub': 'Por favor confirmá tu asistencia antes del 31 de diciembre de 2026.',
+  'details.rsvp.sub': 'Por favor confirmá tu asistencia antes del 20 de enero de 2027.',
   'details.rsvp.link': 'Responder Online \u2192',
   'details.closingHeadline': '¡Nos vemos en Miami!',
 
   // Timeline Section (Home & Details Page)
   'timeline.subtitle': 'La Noche',
   'timeline.title': 'Cronograma',
+  'timeline.arrivalNote': 'El lugar abre a las <strong>5:00 PM</strong>',
   'timeline.ceremony.time': '5:30 PM',
   'timeline.ceremony.title': 'Ceremonia',
   'timeline.cocktail.time': '6:00 PM',
@@ -108,7 +109,7 @@ export const esStrings: Record<string, string> = {
   // RSVP Page
   'rsvp.subtitle': 'Confirmación',
   'rsvp.title': 'Confirmá tu Asistencia',
-  'rsvp.deadline': 'Por favor avisanos si podés acompañarnos antes del 31 de diciembre de 2026.',
+  'rsvp.deadline': 'Por favor avisanos si podés acompañarnos antes del 20 de enero de 2027.',
   'rsvp.firstNameLabel': 'Nombre',
   'rsvp.firstNamePlaceholder': 'Larry',
   'rsvp.lastNameLabel': 'Apellido',
@@ -131,7 +132,7 @@ export const esStrings: Record<string, string> = {
   'thanks.received': 'Recibimos tu confirmación.',
   'thanks.celebrate': '¡No vemos la hora de celebrar con vos!',
   'thanks.personalNoteLabel': 'Una Nota Personal de Lianne y Lucas',
-  'thanks.updateNote': '¿Necesitás hacer algún cambio más adelante? Podés volver a la <a href="/es/rsvp.html">página de confirmación</a> hasta el 31 de diciembre de 2026 para actualizar la respuesta de tu grupo.',
+  'thanks.updateNote': '¿Necesitás hacer algún cambio más adelante? Podés volver a la <a href="/es/rsvp.html">página de confirmación</a> hasta el 20 de enero de 2027 para actualizar la respuesta de tu grupo.',
   'thanks.backHome': 'Volver al Inicio',
 
   // Journey Page
