@@ -841,6 +841,11 @@ section {
     margin-bottom: 1.75rem;
 }
 
+fieldset.form-group {
+    border: 0;
+    min-width: 0;
+}
+
 .form-group-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -848,6 +853,7 @@ section {
 }
 
 label,
+.form-group legend,
 .guest-name-label {
     display: block;
     margin-bottom: 0.4rem;
