@@ -3,6 +3,7 @@ import { chickenNuggetsEffect } from "./effects/chicken-nuggets";
 import { greekRestaurantGuyEffect } from "./effects/greek-restaurant-guy";
 import { messiMaradonaEffect } from "./effects/messi-maradona";
 import { runawayButtonEffect } from "./effects/runaway-button";
+import { songRequestVetoEffect } from "./effects/song-request-veto";
 import { threesTourneyEffect } from "./effects/threes-tourney";
 import type { EasterEggModule } from "./types";
 
@@ -25,4 +26,5 @@ export const EASTER_EGG_REGISTRY: EasterEggModule[] = [
   chickenNuggetsEffect,
   greekRestaurantGuyEffect,
   messiMaradonaEffect,
+  songRequestVetoEffect,
 ];
